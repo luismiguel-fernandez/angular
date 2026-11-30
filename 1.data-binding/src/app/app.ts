@@ -14,9 +14,6 @@ export class App {
   public currentYear:string = "2026-27"
   private favSubject:string = "Sostenibilidad"
 
-  constructor() {
-  }
-
   getFavSubject() {
     return this.favSubject
   }
