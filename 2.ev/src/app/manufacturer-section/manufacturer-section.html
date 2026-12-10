@@ -1,1 +1,20 @@
-<p>manufacturer-section works!</p>
+<div class="container">
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-3">
+        <!-- Añadir las tarjetas -->
+         @for (m of manufacturers; track m.id) {
+            
+
+            <section class="card" style="max-width: fit-content">
+            <img src="assets/img/{{m.name.toLowerCase()}}.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h4 class="card-title">{{m.name}}</h4>
+                <p class="card-text">¡Coches increibles!</p>
+                <a href="#" class="btn-solid theme-primary">Ver todos sus coches</a>
+            </div>
+            </section>
+
+
+
+         }
+    </div>
+</div>
