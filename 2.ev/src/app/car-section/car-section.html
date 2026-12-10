@@ -1,1 +1,8 @@
-<p>car-section works!</p>
+<div class="container">
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-3">
+        <!-- Añadir las tarjetas -->
+         @for (car of vehicles; track car.id) {
+            <p>{{car.name}}</p>
+         }
+    </div>
+</div>
