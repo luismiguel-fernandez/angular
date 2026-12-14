@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { CarSection } from '../car-section/car-section';
 
 @Component({
-  imports: [],
+  imports: [CarSection],
   selector: 'app-header',
   styleUrl: './header.css',
   templateUrl: './header.html',
