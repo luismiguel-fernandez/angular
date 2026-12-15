@@ -1,1 +1,8 @@
-<p>garage-section works!</p>
+<div class="container">
+    <div class="row row-cols-1 md:row-cols-3 lg:row-cols-5 g-3">
+        @for (f of getFavCars(); track f) {
+            <!-- <h5>Vehículo con ID = {{getVehicleById(f)}}</h5> -->
+            <app-car-card [oneCar]="getVehicleById(f)"></app-car-card>
+        }
+    </div>
+</div>

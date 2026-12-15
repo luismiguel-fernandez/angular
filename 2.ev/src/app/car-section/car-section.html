@@ -1,7 +1,7 @@
 <div class="container">
     <div class="row row-cols-1 md:row-cols-3 lg:row-cols-5 g-3">
         <!-- Añadir las tarjetas -->
-         @for (car of vehicles; track car.id) {
+         @for (car of getVehicles(); track car.id) {
             
             <app-car-card [oneCar]="car"></app-car-card>
 
