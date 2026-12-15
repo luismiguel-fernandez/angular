@@ -1,19 +1,9 @@
 <div class="container">
-    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-3">
+    <div class="row row-cols-1 md:row-cols-3 lg:row-cols-5 g-3">
         <!-- Añadir las tarjetas -->
          @for (car of vehicles; track car.id) {
             
-
-            <section class="card" style="max-width: 320px">
-            <img src="assets/{{car.image}}" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h4 class="card-title">{{car.name}}</h4>
-                <p class="card-text">{{car.price | currency:"EUR"}}</p>
-                <a href="#" class="btn-solid theme-primary">Añadir a mi garaje</a>
-            </div>
-            </section>
-
-
+            <app-car-card [oneCar]="car"></app-car-card>
 
          }
     </div>

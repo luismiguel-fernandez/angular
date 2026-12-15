@@ -1,0 +1,12 @@
+<section class="card" style="max-width: 320px">
+<img src="assets/{{oneCar.image}}" class="card-img-top" alt="...">
+<div class="card-body">
+    <h4 class="card-title">{{oneCar.name}}</h4>
+    <p class="card-text">{{oneCar.price | currency:"EUR"}}</p>
+    @if (isAlreadyInFavs()) {
+    <a class="btn-solid theme-warning" (click)="removeCarFromFavs()">Quitar de mi garaje</a>
+    } @else {
+    <a class="btn-solid theme-primary" (click)="addCarToFavs()">Añadir a mi garaje</a>
+    }
+</div>
+</section>

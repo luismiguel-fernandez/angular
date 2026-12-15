@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { ManufacturerCard } from '../manufacturer-card/manufacturer-card';
 
 @Component({
-  imports: [],
+  imports: [ManufacturerCard],
   selector: 'app-manufacturer-section',
   styleUrl: './manufacturer-section.css',
   templateUrl: './manufacturer-section.html',

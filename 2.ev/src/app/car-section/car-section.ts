@@ -1,8 +1,8 @@
-import { CurrencyPipe } from '@angular/common';
 import { Component } from '@angular/core';
+import { CarCard } from '../car-card/car-card';
 
 @Component({
-  imports: [CurrencyPipe],
+  imports: [CarCard],
   selector: 'app-car-section',
   styleUrl: './car-section.css',
   templateUrl: './car-section.html',
